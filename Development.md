@@ -28,3 +28,21 @@
     ```
     pytest tests/TEST_FILENAME.py
     ```
+
+# Documentation
+
+## Pip
+1. Install the project and documentation dependencies:
+    ```
+    pip install --upgrade --editable .[doc]
+    ```
+1. Build the HTML documentation (Linux/OS X):
+    ```
+    cd doc
+    make html
+    ```
+    Build the HTML documentation (Windows):
+    ```
+    cd doc
+    .\make.bat html
+    ```
