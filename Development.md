@@ -10,16 +10,12 @@
     ```
     git clone git@github.com:USERNAME/cytominer-database.git
     cd cytominer-database
-    pip install --upgrade --editable .
+    pip install --upgrade --editable .[dev]
     ```
 
 # Tests
 
 ## Pip
-1. Install the project and test dependencies:
-    ```
-    pip install --upgrade --editable .[test]
-    ```
 1. Run the tests:
     ```
     pytest
@@ -32,10 +28,6 @@
 # Documentation
 
 ## Pip
-1. Install the project and documentation dependencies:
-    ```
-    pip install --upgrade --editable .[doc]
-    ```
 1. Build the HTML documentation (Linux/OS X):
     ```
     cd doc
