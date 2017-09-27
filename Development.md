@@ -10,7 +10,7 @@
     ```
     git clone git@github.com:USERNAME/cytominer-database.git
     cd cytominer-database
-    pip install --upgrade --editable .[dev]
+    pip install --upgrade -r requirements.txt
     ```
 
 # Tests
