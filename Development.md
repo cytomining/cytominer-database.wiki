@@ -1,7 +1,7 @@
 # Installation
 
 ## Requirements
-* [Python 2.7 or 3.6](https://www.python.org/downloads/)
+* [Python 2.7 or 3.5/3.6](https://www.python.org/downloads/)
 * [Git](https://git-scm.com/download/)
 
 ## Pip
