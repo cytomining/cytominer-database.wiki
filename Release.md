@@ -12,4 +12,4 @@
 
 # Post-release
 1. Ensure the [package is on PyPI](https://pypi.python.org/pypi/cytominer-database).
-1. Ensure the [documentation is updated](http://cytominer-database.readthedocs.io/en/latest/), you may need an administrator to [activate the built version](https://readthedocs.org/dashboard/cytominer-database/versions/).
+1. Ensure the [documentation is updated](http://cytominer-database.readthedocs.io/en/latest/), you may need an administrator to [activate the built version](https://readthedocs.org/dashboard/cytominer-database/versions/). You can [check the status of a build](https://readthedocs.org/projects/cytominer-database/builds/), too.
