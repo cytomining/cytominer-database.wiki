@@ -1,6 +1,7 @@
 # Instructions
 
 1. Ensure the [version string in setup.py](https://github.com/cytomining/cytominer-database/blob/master/setup.py#L6) is up to date. See [PEP 440](https://www.python.org/dev/peps/pep-0440/) for version string formatting.
+1. Ensure that requirements_doc.txt is updated. readthedocs is configured to use this as the requirements file (this needs to be set in the [advanced settings of readthedocs](https://readthedocs.org/dashboard/cytominer-database/advanced/)
 1. [Draft a new release](https://github.com/cytomining/cytominer-database/releases/new). If `VERSION` is the setup.py version string, then:
     * the "Tag version" should be `vVERSION`
     * the "Release title" should be `VERSION`
