@@ -18,11 +18,11 @@
 ## Pip
 1. Run the tests:
     ```
-    pytest
+    pytest -Wd
     ```
     or an individual test:
     ```
-    pytest tests/TEST_FILENAME.py
+    pytest -Wd tests/TEST_FILENAME.py
     ```
 
 # Documentation
