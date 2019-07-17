@@ -15,8 +15,9 @@
 
 ## PyPI
 
-1. Ensure the [package is on PyPI](https://pypi.python.org/pypi/cytominer-database).
-2. Ensure the [documentation is updated](http://cytominer-database.readthedocs.io/en/latest/), you may need an administrator to [activate the built version](https://readthedocs.org/projects/cytominer-database/versions/). You can [check the status of a build](https://readthedocs.org/projects/cytominer-database/builds/), too.
+1. Update the PyPI cytominer-database package to new release version by following [these steps](https://packaging.python.org/tutorials/packaging-projects/).
+2. Ensure the [package is on PyPI](https://pypi.python.org/pypi/cytominer-database).
+3. Ensure the [documentation is updated](http://cytominer-database.readthedocs.io/en/latest/), you may need an administrator to [activate the built version](https://readthedocs.org/projects/cytominer-database/versions/). You can [check the status of a build](https://readthedocs.org/projects/cytominer-database/builds/), too.
 
 ## Conda-Forge
 
