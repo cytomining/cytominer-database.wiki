@@ -20,7 +20,7 @@
 
 ## Conda-Forge
 
-We also support conda package management on [conda-forge](https://conda-forge.org/)
+We also support conda package management on [conda-forge](https://conda-forge.org/).
 
 1. The cytominer-database conda package is maintained on an auto-generated [feedstock](https://github.com/conda-forge/cytominer_database-feedstock).
-2. To update the cytominer-database feedstock for a new release version, follow the steps outlined in the [conda-forge community guidelines](https://conda-forge.org/#update_recipe)
+2. To update the cytominer-database feedstock for a new release version, follow the steps outlined in the [conda-forge community guidelines](https://conda-forge.org/#update_recipe).
