@@ -20,9 +20,17 @@
     ```
     pytest
     ```
-    or an individual test:
+    or an individual test, e.g.:
     ```
-    pytest tests/TEST_FILENAME.py
+    pytest tests/test_ingest.py
+    ```
+    or an individual module, e.g.:
+    ```
+    tests/test_ingest.py::test_seed
+    ```
+    or an individual fixture within a module, e.g.:
+    ```
+    tests/test_ingest.py::test_seed[htqc]
     ```
 
 # Documentation
