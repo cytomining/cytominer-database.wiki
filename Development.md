@@ -26,11 +26,11 @@
     ```
     or an individual module, e.g.:
     ```
-    tests/test_ingest.py::test_seed
+    pytest tests/test_ingest.py::test_seed
     ```
     or an individual fixture within a module, e.g.:
     ```
-    tests/test_ingest.py::test_seed[htqc]
+    pytest tests/test_ingest.py::test_seed[htqc]
     ```
 
 # Documentation
