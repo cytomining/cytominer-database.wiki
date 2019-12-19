@@ -32,17 +32,3 @@
     ```
     pytest tests/test_ingest.py::test_seed[htqc]
     ```
-
-# Documentation
-
-## Pip
-1. Build the HTML documentation (Linux/OS X):
-    ```
-    cd doc
-    make html
-    ```
-    Build the HTML documentation (Windows):
-    ```
-    cd doc
-    .\make.bat html
-    ```
