@@ -1,16 +1,17 @@
 # Instructions
 
 1. Ensure the [version string in setup.py](https://github.com/cytomining/cytominer-database/blob/master/setup.py#L6) is up to date. See [PEP 440](https://www.python.org/dev/peps/pep-0440/) for version string formatting.
-2. Ensure that the [version string in setup.cfg](https://github.com/cytomining/cytominer-database/blob/master/setup.cfg#L13) matches. This line ensures that online documentation points to the correct package version.
-3. Ensure that requirements.txt is updated. readthedocs is configured to use this as the requirements file (this needs to be set in the [advanced settings of readthedocs](https://readthedocs.org/dashboard/cytominer-database/advanced/)).
-4. Ensure that the [web hook for readthedocs](https://github.com/cytomining/cytominer-database/settings/hooks/16432057) is configured to activate on release events.
-5. [Draft a new release](https://github.com/cytomining/cytominer-database/releases/new). If `VERSION` is the setup.py version string, then:
+2. Ensure that the [version string in setup.cfg](https://github.com/cytomining/cytominer-database/blob/master/setup.cfg#L13) matches. This line ensures that online documentation points to the correct package version. Updating these values will overwrite their assignment in `doc/conf.py`.
+3. Ensure that the copyright and authors are updated in [`doc/conf.py`](https://github.com/cytomining/cytominer-database/blob/master/doc/conf.py#L51-L52). Note that you can test the build with `python setup.py build_sphinx --build-dir doc/_build`.
+4. Ensure that requirements.txt is updated. readthedocs is configured to use this as the requirements file (this needs to be set in the [advanced settings of readthedocs](https://readthedocs.org/dashboard/cytominer-database/advanced/)).
+5. Ensure that the [web hook for readthedocs](https://github.com/cytomining/cytominer-database/settings/hooks/16432057) is configured to activate on release events.
+6. [Draft a new release](https://github.com/cytomining/cytominer-database/releases/new). If `VERSION` is the setup.py version string, then:
     * the "Tag version" should be `vVERSION`
     * the "Release title" should be `VERSION`
   
     Briefly describe the release. Note any new features or backward incompatible changes. It's nice to cite the efforts of community contributors here, too.
 
-6. Click "Publish release".
+7. Click "Publish release".
 
 # Post-release
 
