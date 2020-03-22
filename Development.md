@@ -16,6 +16,9 @@
 # Tests
 
 ## Pip
+
+See this https://github.com/pytest-dev/pytest/issues/4608 in case of errors
+
 1. Run the tests:
     ```
     pytest
